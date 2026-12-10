@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mptcp-subflow-data-owner-validator"
+version = "1.0.0"
+description = "Deterministic MPTCP migration data-ownership and SLO validator"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Feedback Task" }]
+dependencies = []
+
+[project.scripts]
+mptcp-owner-validator = "mptcp_owner_validator.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["mptcp_owner_validator*"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
